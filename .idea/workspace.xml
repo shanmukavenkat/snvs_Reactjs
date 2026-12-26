@@ -4,11 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="fe0980f2-bbc5-4245-9a66-43b333bc709e" name="Changes" comment="lists maps and the components and the props">
-      <change afterPath="$PROJECT_DIR$/sprint/index2.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/sprint/sample.html" afterDir="false" />
+    <list default="true" id="fe0980f2-bbc5-4245-9a66-43b333bc709e" name="Changes" comment="ReactDom-CreateElement">
       <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Snvs/oddeven/src/App.js" beforeDir="false" afterPath="$PROJECT_DIR$/Snvs/oddeven/src/App.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -34,22 +33,22 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "DefaultHtmlFileTemplate": "HTML File",
-    "RunOnceActivity.OpenProjectViewOnStart": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "WebServerToolWindowFactoryState": "false",
-    "git-widget-placeholder": "komal",
-    "last_opened_file_path": "D:/snvs_Reactjs",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;WebServerToolWindowFactoryState&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;komal&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/snvs_Reactjs&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
@@ -59,7 +58,11 @@
       <option name="presentableId" value="Default" />
       <updated>1747297128583</updated>
       <workItem from="1747297129781" duration="3354000" />
-      <workItem from="1747327418479" duration="4121000" />
+      <workItem from="1747327418479" duration="4531000" />
+      <workItem from="1747397321414" duration="920000" />
+      <workItem from="1747398464399" duration="3158000" />
+      <workItem from="1747656917219" duration="27000" />
+      <workItem from="1747737889949" duration="193000" />
     </task>
     <task id="LOCAL-00001" summary="lists maps and the components and the props">
       <option name="closed" value="true" />
@@ -69,7 +72,23 @@
       <option name="project" value="LOCAL" />
       <updated>1747331974530</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="ReactDom-CreateElement">
+      <option name="closed" value="true" />
+      <created>1747332031630</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1747332031630</updated>
+    </task>
+    <task id="LOCAL-00003" summary="ReactDom-CreateElement">
+      <option name="closed" value="true" />
+      <created>1747332097090</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1747332097090</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -77,6 +96,7 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="lists maps and the components and the props" />
-    <option name="LAST_COMMIT_MESSAGE" value="lists maps and the components and the props" />
+    <MESSAGE value="ReactDom-CreateElement" />
+    <option name="LAST_COMMIT_MESSAGE" value="ReactDom-CreateElement" />
   </component>
 </project>

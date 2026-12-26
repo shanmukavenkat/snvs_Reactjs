@@ -9,6 +9,7 @@
     <mapping directory="$PROJECT_DIR$/Snvs/stateandclasscomponents" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/Snvs/timer" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/Snvs/welco" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/c-7-GoogleSearch" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/sprint" vcs="Git" />
   </component>
 </project>
